@@ -88,12 +88,13 @@ Exemplo:
 
 | Entidade | Artigo | Descrição | Quantidade |
 |----------|--------|-----------|------------|
-| Nome: ROMA, LDA (11) | | | |
-| R31986 | GA 78000010 | Conjunto Gap O/A - S | 1 |
-| R31986 | HV 6013 0250 | Eletrodo Super 6013 Export | 216 |
+| Nome: Acme Comércio, Lda (11) | | | |
+| C001 | LUVA-422-P | Luva modelo 422 tamanho P | 10 |
+| C001 | LUVA-422-M | Luva modelo 422 tamanho M | 5 |
+| C001 | LUVA-422-G | Luva modelo 422 tamanho G | 8 |
 | | | | (linha vazia) |
-| Nome: 100% SAFE, Lda (1) | | | |
-| R10930 | NF 0100S05-1000 | Manta anti-fogo em rolo | 25 |
+| Nome: Globex Serviços, SA (1) | | | |
+| C002 | ART-999-X | Artigo genérico tamanho X | 25 |
 
 ---
 
@@ -134,18 +135,15 @@ Após qualquer busca, clique em **📥 Exportar resultados para .xlsx** para bai
 
 ## 📦 Exemplo de resultado
 
-**Cliente:** SN Seixal - Siderurgia Nacional, SA (A30192)
-**Palavra-chave:** `luva 422**
-**Quantidade total:** 90
+**Cliente:** Acme Comércio, Lda (C001)
+**Palavra-chave:** `luva 422`
+**Quantidade total:** 23
 
 | Artigo | Descrição | Quantidade |
 |--------|-----------|------------|
-| TEG 422-10 | LUVA IMPACTO CUT D TEGERA 422 T: 10 | 36 |
-| TEG 422-11 | LUVA IMPACTO CUT D TEGERA 422 T: 11 | 6 |
-| TEG 422-9 | LUVA IMPACTO CUT D TEGERA 422 T: 9 | 30 |
-| TEG 422-7 | LUVA IMPACTO CUT D TEGERA 422 T:7 | 6 |
-| TEG422-12 | LUVA IMPACTO CUT D TEGERA 422 T: 12 | 6 |
-| TEG422-8 | LUVA IMPACTO CUT D TEGERA 422 T: 8 | 6 |
+| LUVA-422-P | Luva modelo 422 tamanho P | 10 |
+| LUVA-422-M | Luva modelo 422 tamanho M | 5 |
+| LUVA-422-G | Luva modelo 422 tamanho G | 8 |
 
 ---
 
