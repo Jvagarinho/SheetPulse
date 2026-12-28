@@ -88,6 +88,13 @@ sales_df: Optional[pd.DataFrame] = st.session_state.sales_df
 
 if sales_df is None or sales_df.empty:
     st.info("Carregue um ficheiro de vendas para começar.")
+    st.divider()
+    st.markdown(
+        "<div style='text-align:center; color:#888; font-size:0.9rem; margin-top:2rem;'>"
+        "Built with ❤️ by IterioTech de Jorge Vagarinho"
+        "</div>",
+        unsafe_allow_html=True,
+    )
     st.stop()
 
 st.subheader(f"Pré-visualização — {st.session_state.source_name}")
@@ -295,11 +302,3 @@ if st.session_state.last_results:
     )
 else:
     st.button("📥 Exportar resultados para .xlsx", disabled=True)
-
-st.divider()
-st.markdown(
-    "<div style='text-align:center; color:#888; font-size:0.9rem; margin-top:2rem;'>"
-    "Built with ❤️ by IterioTech de Jorge Vagarinho"
-    "</div>",
-    unsafe_allow_html=True,
-)
