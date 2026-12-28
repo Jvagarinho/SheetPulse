@@ -295,3 +295,11 @@ if st.session_state.last_results:
     )
 else:
     st.button("📥 Exportar resultados para .xlsx", disabled=True)
+
+st.divider()
+st.markdown(
+    "<div style='text-align:center; color:#888; font-size:0.9rem; margin-top:2rem;'>"
+    "Built with ❤️ by IterioTech de Jorge Vagarinho"
+    "</div>",
+    unsafe_allow_html=True,
+)
